@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        /* 1. Membuat kontainer utama agar lebar web pas dan berada di tengah (seperti kertas) */
+        .pembungkus-portofolio {
+            max-width: 900px;
+            margin: 0 auto;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        /* 2. Memaksa tabel mengisi penuh area kontainer & merapikan garis ganda menjadi tunggal */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        /* 3. Memberikan ruang napas (padding) di dalam sel dan menempelkan teks ke atas */
+        td {
+            padding: 15px;
+            vertical-align: top;
+        }
+
+        /* 4. Mengatur lebar 3 kolom untuk Tabel PERTAMA (tanpa nth-child) */
+        table:first-of-type td:first-child { width: 23%; }
+        table:first-of-type td:first-child + td { width: 45%; }
+        table:first-of-type td:last-child { width: 32%; }
+
+        /* 5. Mengatur lebar 3 kolom untuk Tabel KEDUA (Peer Review) agar 1/3 sama rata */
+        table:last-of-type td { width: 33.33%; }
+
+        /* 6. Memberi jarak dan memisahkan teks tebal agar menyerupai judul bagian */
+        b {
+            display: block;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<div class="pembungkus-portofolio">
+<body>
+        <h2 align="center">Jonh Doe</h2> </body>
+        <p align="center">Home | Projects | Blogs | Contact</p>
+        <h3 align="center">Web Developer and Designer</h3>
+        <table align="center">
+            <style>
+                table, th, td{
+                    border: 1px solid black;
+                }
+            </style>
+            <td>
+                <b>Portofolio Highlights</b>
+                <ul>
+                    <li>Responsive HTML Layout</li>
+                    <li>E-commerce Storefront</li>
+                    <li>Interactive Form Design</li>
+                    <li>Event Countdown Widget</li>
+                    <li>Prototype Landing Pages</li>
+                </ul>
+            </td>
+            <td>
+                <b>Carrer Achievements</b><br/>
+                Frontend Developer [Intern] at XYZ <br/>
+                Headed major product redesign resulting in a 40% increase in user engagement. <br/>
+                <a href="">View My LinkedIn Profile</a><br/>
+                <br/>
+                <b>Community Involvement</b><br/>
+                Active participant in local and online developer forums. Regularly contibute to web development blogs and GitHub projects. <br/>
+                <a href="">Visit My GitHub</a>
+            </td>
+            <td>
+                <b>Academic Qualifications</b><br/>
+                <br/>
+                B.Tech (Computer Science) from ABC University <br/>
+                Specialization:
+                <ul>
+                    <li>System Analysis</li>
+                    <li>Advance JavaScript Techniques</li>
+                    <li>Web Accessibility Standards</li>
+                    <li>Performance Optimization in Web Applications</li>
+                    <li>Cloud Computing Infrastructure</li>
+                    <li>Security in Web Applications</li>
+                    <li>Advance Algorithms</li>
+                </ul>
+            </td>
+        </table> <br/>
+        <b>Peer Review</b>
+        <table align="center">
+            <style>
+                table, th, td{
+                    border: 1px solid black;
+                }
+            </style>
+            <td>
+                Jonh Doe consistently delivers high- quality, inovative solutions that exceed project expetations. - Steven Project Lead
+            </td>
+            <td>
+                John Doe is know for his precise attention to detail and his ability to mentor younger developers. - David, UI Designer
+            </td>
+            <td>
+                John's approach to problem solving has been instrumental in our success. - Sarah, Frontend Developer
+            </td>
+        </table>
+        <p align="center">(C)  [2025] All righys reserved by John Doe</p>
+
+</div>
+</html>
